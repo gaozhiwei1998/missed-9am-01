@@ -6,8 +6,8 @@ Believable because it is barely an excuse: the calendar-body split is universal,
 """
 import os
 
-LINE = 'Sorry I missed the 9 a.m. call - my calendar said 9, my body said absolutely not, and my body had the password.'
-# Gate from the competition rules: entry.txt, 1-120 characters.
+LINE = "Sorry I missed the 9 a.m. call - my calendar said 9, my body said absolutely not, and my body had the password."
+# Gate from the competition rules: entry.txt, 1-120 characters, UTF-8.
 GATE = 120
 
 
